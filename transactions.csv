@@ -1,0 +1,5 @@
+account_number;moment;type;amount;description
+1001;2025-10-21T14:20:41.908806;DEPOSIT;1000.00;Depósito inicial
+1001;2025-10-21T14:23:41.908806;WITHDRAW;-300.00;Saque realizado
+1001;2025-10-21T14:20:41.916891;TRANSFER;-200.00;Transfer. para poupança
+2001;2025-10-21T14:20:41.916907;TRANSFER;200.00;Transfer. para poupança
